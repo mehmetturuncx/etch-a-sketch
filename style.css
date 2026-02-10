@@ -1,0 +1,56 @@
+body{
+    font-family: monospace;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    background: #3ffbc9;
+    background: radial-gradient(circle, rgba(63, 251, 201, 1) 24%, rgba(109, 70, 252, 1) 100%);
+}
+
+#container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    width: 560px;
+    height: 560px;
+    margin-top: 20px;
+    border: solid;
+}
+
+.square{
+    box-sizing: border-box;
+    outline: 1px solid #ccc;
+    border-color: darkslateblue;
+    background-color: white;
+}
+
+#gridButton, #resetButton{
+    height: 50px;
+    width: 170px;
+    font-size: 20px;
+    border-radius: 10px;
+    background-color:darkcyan;
+    color: aliceblue;
+}
+
+#currentGridSize{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    color: aliceblue;
+}
+
+.buttons{
+    display: flex;
+    min-width: 560px;
+    justify-content: space-between;
+}
+
+h1{
+    font-size: 23px;
+}
